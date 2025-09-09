@@ -28,14 +28,6 @@ Deploy custom-branded onboarding applications for your clients in minutes. Our p
 #### **Developer-First API Platform**
 Built by developers, for developers. Our RESTful APIs are designed to integrate seamlessly into your existing workflows, with comprehensive documentation and SDKs for popular languages.
 
-### 🛠️ Our Technology Stack
-
-- **AI/ML**: Google Cloud AI, InsightFace, Custom Neural Networks
-- **Backend**: Node.js, Python, PostgreSQL
-- **Frontend**: React, React Native, Expo
-- **Infrastructure**: Docker, Kubernetes, Traefik
-- **Cloud**: Multi-cloud architecture (GCP, Hetzner)
-
 ### 📊 By The Numbers
 
 - **99.9%** Uptime SLA
@@ -63,52 +55,32 @@ Headquartered in Mexico, we serve customers worldwide with localized support and
 
 ### 📚 Resources
 
-- **[API Documentation](https://docs.zaits.com.mx)** - Comprehensive guides and API references
-- **[Developer Portal](https://zaits.com.mx)** - Sign up and get started
-- **[Status Page](https://status.zaits.com.mx)** - Real-time system status
-- **[Blog](https://blog.zaits.com.mx)** - Latest updates and technical insights
+- **[API Documentation](https://docs.zaits.net)** - Comprehensive guides and API references
+- **[Developer Portal](https://zaits.net)** - Sign up and get started
 
 ### 🚀 Get Started
 
 Ready to transform your identity verification process?
 
-1. **Sign Up**: Create a free account at [zaits.com.mx](https://zaits.com.mx)
+1. **Sign Up**: Create a free account at [zaits.net](https://zaits.net)
 2. **Get API Keys**: Generate your API credentials from the dashboard
 3. **Integrate**: Use our SDKs or REST APIs to start verifying identities
 4. **Scale**: Upgrade your plan as your business grows
 
 ### 💬 Connect With Us
 
-- **Email**: [contact@zaits.com.mx](mailto:contact@zaits.com.mx)
-- **Support**: [support@zaits.com.mx](mailto:support@zaits.com.mx)
-- **Sales**: [sales@zaits.com.mx](mailto:sales@zaits.com.mx)
-- **LinkedIn**: [Zaits LLC](https://linkedin.com/company/zaits)
-- **Twitter**: [@ZaitsAI](https://twitter.com/zaitsai)
+- **Email**: [contact@zaits.net](mailto:contact@zaits.net)
+- **Support**: [support@zaits.net](mailto:support@zaits.net)
+- **Sales**: [sales@zaits.net](mailto:sales@zaits.net)
+- **LinkedIn**: [Zaits LLC](https://linkedin.com/company/zaits-llc)
 
-### 🏆 Featured Projects
-
-#### [zaits-platform](https://github.com/zaits-llc/platform)
-Our core platform repository containing the API services, dashboard, and infrastructure code.
-
-#### [onboarding-sdk](https://github.com/zaits-llc/onboarding-expo)
-Open-source SDKs for integrating Zaits services into your applications.
-
-#### [zaits-docs](https://github.com/zaits-llc/zaits-docs)
+### 📚 Documentation
+#### [zaits-docs](https://docs.zaits.net)
 Comprehensive documentation and integration guides.
 
 ### 📜 License & Legal
 
 - **Business License**: Zaits, LLC is a registered Limited Liability Company
-- **Terms of Service**: [zaits.com.mx/terms](https://zaits.com.mx/terms)
-- **Privacy Policy**: [zaits.com.mx/privacy](https://zaits.com.mx/privacy)
-
-### 🤝 Contributing
-
-We welcome contributions from the community! Check out our open-source projects and feel free to:
-- Report bugs and request features
-- Submit pull requests
-- Improve documentation
-- Share your integration experiences
 
 ### 🌟 Why Choose Zaits?
 
