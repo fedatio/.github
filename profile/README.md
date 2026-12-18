@@ -72,7 +72,7 @@ Precios en pesos mexicanos (MXN), IVA no incluido. Los créditos se consumen seg
 |---|---|
 | General | contact@fedatio.com |
 | Ventas / Empresa | sales@fedatio.com |
-| Reporte de errores | [GitHub Issues](https://github.com/zaits-id/platform/issues) |
+| Reporte de errores | [GitHub Issues](https://github.com/fedatio/platform/issues) |
 
 ---
 
