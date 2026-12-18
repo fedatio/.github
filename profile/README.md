@@ -1,70 +1,79 @@
-# Zaits
+# Fedatio
 
-**AI-Powered Document Processing & Identity Verification**
+**Plataforma de verificación de identidad (KYC/IDV) para México**
 
-[zaits.net](https://zaits.net) · [API Docs](https://zaits.gitbook.io/api) · [support@zaits.net](mailto:support@zaits.net)
+[fedatio.com](https://fedatio.com) · [Documentación de la API](https://fedatio.com/docs) · [contact@fedatio.com](mailto:contact@fedatio.com)
 
 ---
 
-We build infrastructure for identity. Zaits gives developers and product teams a single API to verify who someone is — through document OCR, biometric face recognition, and government record lookups — without building or maintaining any AI infrastructure themselves.
+Construimos infraestructura de identidad. Fedatio le da a desarrolladores y equipos de
+producto una sola API para verificar quién es una persona (OCR de documentos, reconocimiento
+facial con prueba de vida y consulta de registros gubernamentales) sin construir ni mantener
+infraestructura de IA.
 
-Our goal is to make identity verification as straightforward as a single HTTP request.
+Nuestro objetivo: que verificar una identidad sea tan simple como una llamada HTTP.
 
-## What We Build
+## Qué construimos
 
-**Document OCR**
-Extract structured data from passports, national IDs, utility bills, and more. Our pipeline combines local Tesseract processing with Google Cloud Document AI and applies intelligent preprocessing per document type.
+**OCR de documentos**
+Extrae datos estructurados de la credencial para votar (INE), pasaportes, comprobantes de
+domicilio y más, con un pipeline autohospedado y preprocesamiento por tipo de documento.
 
-**Biometric Verification**
-1:1 face matching, liveness detection, age and gender estimation, emotion analysis, and fingerprint comparison — all via REST.
+**Verificación biométrica**
+Comparación facial 1:1, prueba de vida (anti-suplantación), análisis facial y comparación de
+huellas, vía REST.
 
-**Identity Verification**
-Government ID validation with fraud detection, MRZ parsing, CURP validation, and direct integration with Mexican government registries (INE, RENAPO).
+**Verificación de identidad**
+Validación de identidad con detección de fraude, lectura de MRZ, validación de CURP ante
+RENAPO y verificación contra la lista nominal del INE.
 
-**White-Label Onboarding**
-Deploy fully branded verification flows for your end users, complete with document signing, webhook events, and audit trails.
+**Onboarding white-label**
+Despliega flujos de verificación con tu marca para tus usuarios finales, con firma electrónica
+de documentos, eventos de webhook y trazabilidad de auditoría.
 
-## Repositories
+## Repositorios
 
-| Repository | Description |
+| Repositorio | Descripción |
 |---|---|
-| `platform` | Core platform — React dashboard, API servers, Face API, OCR microservice |
-| `docs` | Public API documentation (also published to [zaits.gitbook.io/api](https://zaits.gitbook.io/api)) |
+| `platform` | Plataforma principal: panel React, servidores de API, Face API y microservicio de OCR |
+| `docs` | Documentación pública de la API (también en [fedatio.com/docs](https://fedatio.com/docs)) |
 
-## Quick Start
+## Inicio rápido
 
 ```bash
-# Extract text from a document
-curl -X POST https://api.zaits.net/v1/ocr/extract \
-  -H "Authorization: Bearer YOUR_API_KEY" \
-  -F "image=@document.jpg"
+# Extraer datos de una identificación (INE o pasaporte)
+curl -X POST https://api.fedatio.com/v1/ocr/extract/id \
+  -H "Authorization: Bearer TU_API_KEY" \
+  -F "image=@ine.jpg"
 
-# Verify two faces match
-curl -X POST https://api.zaits.net/v1/face/verify \
-  -H "Authorization: Bearer YOUR_API_KEY" \
+# Verificar que dos rostros coinciden
+curl -X POST https://api.fedatio.com/v1/face/verify \
+  -H "Authorization: Bearer TU_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"image1": "<base64>", "image2": "<base64>"}'
 ```
 
-Get your API key at [zaits.net](https://zaits.net) — the Free plan requires no credit card.
+Obtén tu API key en [fedatio.com](https://fedatio.com); el plan Gratis no requiere tarjeta.
 
-## Pricing
+## Precios
 
-| Plan | Monthly | Requests |
+| Plan | Mensual | Créditos/mes |
 |---|---|---|
-| Free | $0 | 20 |
-| Basic | $39 | 2,500 |
-| Pro | $149 | 20,000 |
-| Enterprise | $499 | On Demand |
+| Gratis | $0 | 50 |
+| Inicio | $1,900 MXN | 12,000 |
+| Crecimiento | $6,900 MXN | 50,000 |
+| Empresa | A medida | A medida |
 
-## Get in Touch
+Precios en pesos mexicanos (MXN), IVA no incluido. Los créditos se consumen según el endpoint.
+
+## Contacto
 
 | | |
 |---|---|
-| General | support@zaits.net |
-| Enterprise | enterprise@zaits.net |
-| Bug reports | [GitHub Issues](https://github.com/zaits-llc/platform/issues) |
+| General | contact@fedatio.com |
+| Ventas / Empresa | sales@fedatio.com |
+| Reporte de errores | [GitHub Issues](https://github.com/zaits-id/platform/issues) |
 
 ---
 
-*© 2024 Zaits, LLC.*
+*© 2026 Fedatio · Eduardo Dorantes*
